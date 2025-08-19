@@ -1,13 +1,13 @@
+import HomeView from "src/views/home/Home.view";
 import type { Route } from "./+types/home";
-import { Welcome } from "../welcome/welcome";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "FullStack Test PokeApp - Inicio" },
+    { name: "description", content: "Bienvenido a la PokeApp. Explora la Pokédex y gestiona a tus entrenadores Pokémon." },
   ];
 }
 
 export default function Home() {
-  return <Welcome />;
+  return <HomeView />;
 }
